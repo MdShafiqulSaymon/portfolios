@@ -48,6 +48,16 @@
             <h1><code style="color: orangered">Projects</code></h1>
 
             <hr>
+            <h2>Pico: On-Device Voice Agent on Raspberry Pi</h2>
+            <hr>
+            <ul>
+              <li>Technologies/Tools: Raspberry Pi 4, Python, faster-whisper, Qwen 2.5 0.5B (Ollama), Piper TTS, Google Calendar API, I2S audio (INMP441, MAX98357A), SPI display (ST7789)</li>
+              <li>Github URL: <a href="https://github.com/MdShafiqulSaymon/pico-bot" target="_blank">Project</a></li>
+              <li>Demo: <a href="https://github.com/MdShafiqulSaymon/pico-bot/blob/main/assets/pico_demo.mp4" target="_blank">Video</a></li>
+              <li>Goals and Objectives of the project: <br>
+              Fully on-device voice agent (no GPU, no cloud model) that turns speech into real actions: it parses the request, confirms it out loud, and books the event in Google Calendar. Profiled the speech-to-text, LLM and TTS stages on the Pi, routed calendar tasks to a rule-based parser after the 0.5B model proved unreliable for dates, and found that an undervolted power supply made every AI stage 3–5x slower.</li>
+            </ul>
+
             <h2>AI Agent Chat Bot</h2>
             <hr>
             <ul>
